@@ -5,3 +5,4 @@
 /.vs/slnx.sqlite
 /.vs
 /NZWalks.API/obj
+/NZWalks.API/bin/Debug/net8.0
